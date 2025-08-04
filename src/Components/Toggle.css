@@ -1,0 +1,38 @@
+.App{
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Main-T{
+    width: 160px;
+    height: 70px;
+    background-color: rebeccapurple;
+    border-radius: 110px;
+}
+
+.switch{
+    border-radius: 50%;
+    background-color: brown;
+    height: 70px;
+    width: 70px;
+    text-align: center;
+}
+.Text{
+    font-size: 40px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 8vh;
+}
+
+.ON{
+    background-color: greenyellow;
+    transform: translate(90px);
+}
+.OFF{
+        background-color: red;
+    transform: translate(0px);
+}
